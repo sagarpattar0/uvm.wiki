@@ -1,3 +1,6 @@
+# resource vs config db  
+  
+  
 link to article:[https://verificationacademy.com/forums/uvm/what-difference-between-uvmconfigdb-and-uvmresourcedb](https://verificationacademy.com/forums/uvm/what-difference-between-uvmconfigdb-and-uvmresourcedb)  
   
 I would like to know What is the difference between uvm_config_db and uvm_resource_db ?
